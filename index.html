@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Feliz Cumpleaños</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+</head>
+<body class="inicio">
+
+    <div class="fondo-inicio"></div>
+
+    <!-- Decoraciones flotantes -->
+    <div class="flotante decor1"></div>
+    <div class="flotante decor2"></div>
+    <div class="flotante decor3"></div>
+
+    <div class="container-center fade-in">
+        <h1 class="titulo">Feliz cumpleaños Lynn</h1>
+
+        <!-- BOTÓN -->
+        <button id="openBtn" class="btn-abrir fade-in">Abrir</button>
+    </div>
+
+    <script>
+        const openBtn = document.getElementById("openBtn");
+
+        openBtn.addEventListener("click", () => {
+            // Señal para carta.html: debe iniciar música
+            localStorage.setItem("playMusic", "yes");
+
+            // Ir a la carta
+            window.location.href = "carta.html";
+        });
+    </script>
+
+</body>
+</html>
+
